@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ModTheSpire",
+      "request": "launch",
+      "mainClass": "com.evacipated.cardcrawl.modthespire.Loader",
+      "cwd": "E:\\steam\\steamapps\\common\\SlayTheSpire",
+      "args": [
+        "-m", "E:\\steam\\steamapps\\common\\SlayTheSpire\\mods",      // 你的 mods 目录
+        "-d", "E:\\steam\\steamapps\\common\\SlayTheSpire",           // 游戏根目录
+        "-j", "E:\\steam\\steamapps\\common\\SlayTheSpire\\jre\\bin\\java.exe" // 可选，若需要指定JRE
+      ],
+      "classPaths": [
+        "E:\\steam\\steamapps\\workshop\\content\\646570\\1605060445\\ModTheSpire.jar",
+        // "E:\\steam\\steamapps\\workshop\\content\\646570\\1605833019\\BaseMod.jar",
+        // "E:\\steam\\steamapps\\workshop\\content\\646570\\1609158507\\StSLib.jarr",
+        // "E:/steam/steamapps/common/SlayTheSpire/desktop-1.0.jar",
+        // "target/classes"
+      ],
+      "preLaunchTask": "Build Mod"
+    }
+  ]
+}

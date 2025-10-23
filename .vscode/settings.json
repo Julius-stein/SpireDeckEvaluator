@@ -1,0 +1,16 @@
+{
+  "java.configuration.checkProjectSettingsExclusions": false,
+  "java.home": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-8.0.462.8-hotspot",
+  "java.project.sourcePaths": [
+    "src/main/java"
+  ],
+  "java.project.outputPath": "target/classes",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "maven.executable.path": "C:\\Program Files\\ApacheMaven\\apache-maven-3.9.11\\bin\\mvn.cmd",
+  "files.exclude": {
+    "**/target": true
+  },
+  "java.debug.settings.console": "externalTerminal",
+  "java.debug.settings.showHex": false,
+  "java.import.gradle.enabled": false
+}
